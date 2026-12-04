@@ -237,26 +237,6 @@
   display: block;
 }
 
-/* Conceptualised & Crafted By Badge */
-.reception-crafted-by-wrap {
-  position: absolute;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  pointer-events: none;
-  z-index: 2;
-}
-
-.reception-crafted-by-img {
-  width: 76px;
-  max-width: 80px;
-  height: auto;
-  display: block;
-}
-
 /* Responsive Scaling */
 @media (max-width: 480px) {
   .reception-venue-text {
@@ -304,13 +284,6 @@
   .reception-illustration-wrapper {
     margin-top: 28px;
   }
-  .reception-crafted-by-img {
-    width: 68px;
-    max-width: 72px;
-  }
-  .reception-crafted-by-wrap {
-    bottom: 18px;
-  }
 }
 
 @media (max-width: 360px) {
@@ -321,13 +294,6 @@
   }
   .reception-venue-text {
     font-size: 10.5px;
-  }
-  .reception-crafted-by-img {
-    width: 64px;
-    max-width: 68px;
-  }
-  .reception-crafted-by-wrap {
-    bottom: 16px;
   }
 }
 

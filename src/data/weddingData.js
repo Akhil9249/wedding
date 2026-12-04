@@ -64,6 +64,19 @@ export const weddingData = {
     venue: "Venue: Klay-hills, Calicut",
     mapUrl: "https://maps.google.com/?q=Klay-hills+Calicut"
   },
+  ahmedabadReception: {
+    graceText:
+      "By the grace of Lord Ganesha and the blessings of our elders, we request your gracious presence at the sacred wedding reception of",
+    date: "Date: Sunday, 17th January 2027",
+    time: "Time: 7:00 PM onwards",
+    venue: "Venue: Vraj Garden Club House, Ahmedabad",
+    mapUrl: "https://maps.google.com/?q=Vraj+Garden+Club+House+Ahmedabad",
+    closingText:
+      "With hearts full of love and gratitude, we seek your blessings and presence as they begin their new journey together.",
+    regardsLabel: "With Regards",
+    regardsName: "S.A.Airconditioning",
+    blessingsNote: "Blessings Only"
+  },
   couple: {
     bride: {
       firstName: "Manisha",

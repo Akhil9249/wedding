@@ -4,7 +4,6 @@ import bellLeftImg from '../../assets/images/bell-left.webp';
 import bellRightImg from '../../assets/images/bell-right.webp';
 import receptionImg from '../../assets/images/reception.png';
 import receptionTitleImg from '../../assets/images/the-beginning-of-always.webp';
-import rectangleImg from '../../assets/images/Rectangle.webp';
 import { weddingData } from '../../data/weddingData';
 import { GiClick } from 'react-icons/gi';
 
@@ -96,15 +95,6 @@ export default function Reception({ data }) {
             loading="lazy"
         decoding="async"
           />
-          <div className="reception-crafted-by-wrap">
-            <img 
-              src={rectangleImg} 
-              alt="Conceptualised & crafted by Urban Knots" 
-              className="reception-crafted-by-img"
-              width="76"
-              height="24"
-            />
-          </div>
         </div>
       </div>
     </section>

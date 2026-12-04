@@ -12,6 +12,7 @@ import Countdown from './components/Countdown/Countdown';
 import Venue from './components/Venue/Venue';
 import RSVP from './components/RSVP/RSVP';
 import Reception from './components/Reception/Reception';
+import AhmedabadReception from './components/AhmedabadReception/AhmedabadReception';
 import Footer from './components/Footer/Footer';
 import MusicPlayer from './components/MusicPlayer/MusicPlayer';
 import FallingPetals from './components/FallingPetals/FallingPetals';
@@ -55,6 +56,9 @@ function App() {
 
         {/* 8. The Beginning of Always (Wedding Reception) */}
         <Reception data={weddingData.reception} />
+
+        {/* 9. Ahmedabad Wedding Reception */}
+        <AhmedabadReception data={weddingData.ahmedabadReception} />
 
         {/* Footer */}
         <Footer />
