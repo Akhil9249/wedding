@@ -27,6 +27,9 @@ function App() {
         {/* Floating Background Music Player */}
         <MusicPlayer />
 
+        {/* 1. Header with Auspicious Blessings */}
+        <Header data={weddingData.header} couple={weddingData.couple} />
+
         {/* 7. Varmala (Wedding) Event */}
         <RSVP data={weddingData.varmala} />
 
