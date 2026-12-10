@@ -53,7 +53,7 @@ export default function WelcomeDinner({ data }) {
         {/* Venue Pill Button */}
         <div className="welcome-dinner-venue-wrapper scroll-reveal">
           <a
-            href={event?.mapUrl || "https://maps.google.com/?q=Morickap+Lords+83+Wayanad"}
+            href={event?.mapUrl || "https://www.google.com/maps/place/Ashirvadh+Nature+Resorts/@11.6653347,76.1916555,15z/data=!4m9!3m8!1s0x3ba609007e0d2055:0x4fb0aebb713bf8f0!5m2!4m1!1i2!8m2!3d11.6639178!4d76.1919196!16s%2Fg%2F11zb7q_kw_?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"}
             target="_blank"
             rel="noopener noreferrer"
             className="welcome-dinner-venue-box"
