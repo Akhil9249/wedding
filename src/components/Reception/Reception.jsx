@@ -59,7 +59,7 @@ export default function Reception({ data }) {
 
         {/* Event Subtitle */}
         <p className="reception-subtitle">
-          {event?.subtitle || "(Wedding Reception)"}
+          {event?.subtitle || "(Calicut Wedding Reception)"}
         </p>
 
         {/* Date & Time */}

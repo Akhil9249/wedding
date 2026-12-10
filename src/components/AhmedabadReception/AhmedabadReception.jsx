@@ -1,6 +1,7 @@
 import React from 'react';
 import './AhmedabadReception.css';
 import ornamentImg from '../../assets/images/ornament.webp';
+import lifetimeTitleImg from '../../assets/images/Life Time PNG.png';
 import ahmedabadReceptionImg from '../../assets/images/ahmedabad-reception.png';
 import rectangleImg from '../../assets/images/Rectangle.webp';
 import { weddingData } from '../../data/weddingData';
@@ -12,15 +13,10 @@ import { GiClick } from 'react-icons/gi';
 export default function AhmedabadReception({ data }) {
   const info = data || weddingData.ahmedabadReception;
 
-  const graceText =
-    info?.graceText ||
-    (Array.isArray(info?.graceLines) ? info.graceLines.join(' ') : null) ||
-    "By the grace of Lord Ganesha and the blessings of our elders, we request your gracious presence at the sacred wedding reception of";
-
-  const closingText =
-    info?.closingText ||
-    (Array.isArray(info?.closingLines) ? info.closingLines.join(' ') : null) ||
-    "With hearts full of love and gratitude, we seek your blessings and presence as they begin their new journey together.";
+  const taglineLines = info?.taglineLines || [
+    "A celebration of love, family, and",
+    "new beginnings"
+  ];
 
   return (
     <section
@@ -42,9 +38,30 @@ export default function AhmedabadReception({ data }) {
           />
         </div>
 
-        {/* Invocation Text */}
-        <p className="ahmedabad-grace-text scroll-reveal">
-          {graceText}
+        {/* Intro Tagline */}
+        <p className="ahmedabad-tagline scroll-reveal">
+          {taglineLines.map((line, idx) => (
+            <React.Fragment key={idx}>
+              {line}
+              {idx < taglineLines.length - 1 && <br />}
+            </React.Fragment>
+          ))}
+        </p>
+
+        {/* Event Title */}
+        <h2 className="ahmedabad-title-wrap scroll-reveal">
+          <img
+            src={lifetimeTitleImg}
+            alt={info?.title || "A Lifetime of Us"}
+            className="ahmedabad-title-img"
+            width="236"
+            height="40"
+          />
+        </h2>
+
+        {/* Event Subtitle */}
+        <p className="ahmedabad-subtitle scroll-reveal">
+          {info?.subtitle || "(Ahmedabad Wedding Reception)"}
         </p>
 
         {/* Date & Time */}
@@ -68,11 +85,6 @@ export default function AhmedabadReception({ data }) {
             <GiClick className="ahmedabad-venue-click-icon" aria-hidden="true" />
           </a>
         </div>
-
-        {/* Closing Blessing Request */}
-        <p className="ahmedabad-closing-text scroll-reveal">
-          {closingText}
-        </p>
 
         {/* With Regards */}
         <div className="ahmedabad-regards-block scroll-reveal">

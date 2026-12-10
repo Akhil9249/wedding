@@ -1,6 +1,6 @@
 .ahmedabad-reception {
   text-align: center;
-  padding: 16px 16px 20px;
+  padding: 0 16px 20px;
   background: transparent;
   position: relative;
   overflow: hidden;
@@ -27,7 +27,7 @@
 /* Top Decorative Ornament */
 .ahmedabad-ornament-wrap {
   width: 82px;
-  height: 35px;
+  height: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -36,31 +36,59 @@
 
 .ahmedabad-ornament-img {
   width: 82px;
-  height: 35px;
+  height: 18px;
   object-fit: contain;
   display: block;
 }
 
-/* Invocation Script Text */
-.ahmedabad-grace-text {
-  width: 301px;
+/* Intro Tagline */
+.ahmedabad-tagline {
+  width: 197px;
   max-width: 100%;
-  min-height: 76px;
-  height: auto;
   transform: rotate(0deg);
   opacity: 1;
   font-family: 'Italianno', cursive;
   font-weight: 400;
   font-style: normal;
   font-size: 20px;
-  line-height: 27px;
+  line-height: 25px;
   letter-spacing: 0%;
   text-align: center;
   color: #000000;
-  margin: 42px auto 0;
+  margin: 82px auto 0;
+}
+
+/* Event Title */
+.ahmedabad-title-wrap {
+  width: 236px;
+  max-width: 90%;
+  margin: 52px auto 0;
   display: flex;
   align-items: center;
   justify-content: center;
+  box-sizing: border-box;
+}
+
+.ahmedabad-title-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Event Subtitle */
+.ahmedabad-subtitle {
+  font-family: 'Italianno', cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+  margin: 30px auto 0;
+  display: block;
+  box-sizing: border-box;
 }
 
 /* Date & Time Schedule */
@@ -68,7 +96,7 @@
   width: 289px;
   max-width: 100%;
   height: 36px;
-  margin: 57px auto 0;
+  margin: 54px auto 0;
   transform: rotate(0deg);
   opacity: 1;
   display: flex;
@@ -97,7 +125,7 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  margin: 41px auto 0;
+  margin: 34px auto 0;
 }
 
 /* Venue Pill Button */
@@ -177,31 +205,9 @@
   }
 }
 
-/* Closing Blessing Text */
-.ahmedabad-closing-text {
-  width: 324px;
-  max-width: 100%;
-  min-height: 76px;
-  height: auto;
-  transform: rotate(0deg);
-  opacity: 1;
-  font-family: 'Italianno', cursive;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 20px;
-  line-height: 27px;
-  letter-spacing: 0%;
-  text-align: center;
-  color: #000000;
-  margin: 62px auto 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 /* Regards Section */
 .ahmedabad-regards-block {
-  margin: 46px auto 0;
+  margin: 52px auto 0;
   text-align: center;
 }
 
@@ -252,7 +258,7 @@
   letter-spacing: 0%;
   text-align: center;
   color: #000000;
-  margin: 30px auto 0;
+  margin: 34px auto 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -294,18 +300,27 @@
 
 /* Responsive Scaling */
 @media (max-width: 380px) {
-  .ahmedabad-grace-text {
-    margin-top: 34px;
-    min-height: 0;
-    height: auto;
+  .ahmedabad-reception {
+    padding-top: 0;
+  }
+  .ahmedabad-tagline {
+    margin-top: 66px;
     font-size: 18px;
-    line-height: 24px;
+    line-height: 22px;
+  }
+  .ahmedabad-title-wrap {
+    width: 210px;
+    margin-top: 42px;
+  }
+  .ahmedabad-subtitle {
+    font-size: 18px;
+    margin-top: 24px;
   }
   .ahmedabad-schedule {
-    margin-top: 46px;
+    margin-top: 44px;
   }
   .ahmedabad-venue-wrapper {
-    margin-top: 34px;
+    margin-top: 28px;
   }
   .ahmedabad-venue-box {
     padding: 3px 12px;
@@ -320,15 +335,8 @@
     height: 15px;
     font-size: 15px;
   }
-  .ahmedabad-closing-text {
-    margin-top: 50px;
-    min-height: 0;
-    height: auto;
-    font-size: 18px;
-    line-height: 24px;
-  }
   .ahmedabad-regards-block {
-    margin-top: 38px;
+    margin-top: 42px;
   }
   .ahmedabad-illustration-wrapper {
     margin-top: 48px;
@@ -343,10 +351,9 @@
 }
 
 @media (max-width: 360px) {
-  .ahmedabad-grace-text,
-  .ahmedabad-closing-text {
+  .ahmedabad-tagline,
+  .ahmedabad-subtitle {
     font-size: 17px;
-    line-height: 22px;
   }
   .ahmedabad-venue-box {
     padding: 3px 10px;
@@ -373,29 +380,32 @@
 
 /* Smooth staggered scroll reveal timing */
 .ahmedabad-ornament-wrap.scroll-reveal {
+  transition-delay: 0.03s;
+}
+.ahmedabad-tagline.scroll-reveal {
   transition-delay: 0.05s;
 }
-.ahmedabad-grace-text.scroll-reveal {
+.ahmedabad-title-wrap.scroll-reveal {
   transition-delay: 0.1s;
 }
+.ahmedabad-subtitle.scroll-reveal {
+  transition-delay: 0.14s;
+}
 .ahmedabad-schedule.scroll-reveal {
-  transition-delay: 0.15s;
+  transition-delay: 0.18s;
 }
 .ahmedabad-venue-wrapper.scroll-reveal {
-  transition-delay: 0.2s;
-}
-.ahmedabad-closing-text.scroll-reveal {
-  transition-delay: 0.25s;
+  transition-delay: 0.22s;
 }
 .ahmedabad-regards-block.scroll-reveal {
-  transition-delay: 0.3s;
+  transition-delay: 0.26s;
 }
 .ahmedabad-blessings-only.scroll-reveal {
-  transition-delay: 0.35s;
+  transition-delay: 0.3s;
 }
 .ahmedabad-illustration-wrapper.scroll-reveal {
-  transition-delay: 0.4s;
+  transition-delay: 0.35s;
 }
 .ahmedabad-crafted-by-wrap.scroll-reveal {
-  transition-delay: 0.45s;
+  transition-delay: 0.4s;
 }

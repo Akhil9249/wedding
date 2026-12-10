@@ -26,7 +26,7 @@ export const weddingData = {
     date: "Date:  Sunday, 3rd January 2027",
     time: "Time: 7:00 PM",
     venue: "Venue: Lawn, Morickap Lords 83, Wayanad",
-    mapUrl: "https://maps.google.com/?q=Morickap+Lords+83+Wayanad"
+    mapUrl: "https://www.google.com/maps/place/Ashirvadh+Nature+Resorts/@11.6653347,76.1916555,15z/data=!4m9!3m8!1s0x3ba609007e0d2055:0x4fb0aebb713bf8f0!5m2!4m1!1i2!8m2!3d11.6639178!4d76.1919196!16s%2Fg%2F11zb7q_kw_?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"
   },
   sangeet: {
     tagline: "Come ready to dance, celebrate, and keep the party going all night long!",
@@ -58,21 +58,23 @@ export const weddingData = {
   reception: {
     tagline: "A celebration of love, tradition, and the coming together of two families",
     title: "The Beginning of Always",
-    subtitle: "(Wedding Reception)",
+    subtitle: "(Calicut Wedding Reception)",
     date: "Date: Thursday, 7th January 2027",
     time: "Time: 7:00 PM onwards",
     venue: "Venue: Klay-hills, Calicut",
     mapUrl: "https://maps.google.com/?q=Klay-hills+Calicut"
   },
   ahmedabadReception: {
-    graceText:
-      "By the grace of Lord Ganesha and the blessings of our elders, we request your gracious presence at the sacred wedding reception of",
+    taglineLines: [
+      "A celebration of love, family, and",
+      "new beginnings"
+    ],
+    title: "A Lifetime of Us",
+    subtitle: "(Ahmedabad Wedding Reception)",
     date: "Date: Sunday, 17th January 2027",
     time: "Time: 7:00 PM onwards",
     venue: "Venue: Vraj Garden Club House, Ahmedabad",
     mapUrl: "https://maps.google.com/?q=Vraj+Garden+Club+House+Ahmedabad",
-    closingText:
-      "With hearts full of love and gratitude, we seek your blessings and presence as they begin their new journey together.",
     regardsLabel: "With Regards",
     regardsName: "S.A.Airconditioning",
     blessingsNote: "Blessings Only"
