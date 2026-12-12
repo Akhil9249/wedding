@@ -16,7 +16,7 @@ export default function Header({ data, couple }) {
     .replace(/&\s*(?=\S)/g, '&\u00A0 ');
 
   const groomFirstName = coupleData?.groom?.firstName || "Neel";
-  const groomParents = coupleData?.groom?.parents || "Son of Smt\u00A0Sheena &\u00A0 Shri\u00A0 Premchandran";
+  const groomParents = coupleData?.groom?.parents || "Son of Smt\u00A0Sheena &\u00A0 Shri\u00A0 Premchandran Kadathanadan";
   const formattedGroomParents = (groomParents.startsWith('(') ? groomParents : `(${groomParents})`)
     .replace(/&\s*(?=\S)/g, '&\u00A0 ');
 
