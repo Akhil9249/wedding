@@ -60,7 +60,7 @@ export default function WelcomeDinner({ data }) {
             aria-label="View Venue on Google Maps"
           >
             <span className="welcome-dinner-venue-text">
-              {event?.venue || "Venue: Poolside, Ashirvadh Nature Resort, Wayanad"}
+              {event?.venue || "Venue: Lawn, Ashirvadh Nature Resort, Wayanad"}
             </span>
             <GiClick className="welcome-dinner-venue-click-icon" aria-hidden="true" />
           </a>
