@@ -73,7 +73,7 @@ export const weddingData = {
     groom: {
       firstName: "Neel",
       fullName: "Neel Patel",
-      parents: "Son of Smt\u00A0 Sheena &\u00A0 Shri\u00A0 Premchandran"
+      parents: "Son of Smt\u00A0 Sheena &\u00A0 Shri\u00A0 Premchandran Kadathanadan"
     },
     tagline: "Together with their families invite you to celebrate their wedding"
   },
